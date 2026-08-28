@@ -529,9 +529,9 @@ h3 {
     .donation-grid {
         grid-template-columns: repeat(3, minmax(260px, 1fr));
     }
-    .donation-card:last-child {
+    /*.donation-card:last-child {
         grid-column: 2;
-    }
+    }*/
 }
 
 .donation-card {
